@@ -1,0 +1,411 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yerik Castro | Portafolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5ef;
+            color: #222222;
+            line-height: 1.7;
+        }
+
+        header {
+            background: white;
+            padding: 22px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e1d8ca;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222222;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #987052;
+        }
+
+        .hero {
+            min-height: 80vh;
+            padding: 90px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+        }
+
+        .hero-text {
+            max-width: 750px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 5vw, 68px);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            color: #987052;
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .description {
+            font-size: 19px;
+            color: #64748b;
+            margin-bottom: 35px;
+        }
+
+        .photo {
+            width: 280px;
+            height: 280px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            border: 5px solid #b8aa98;
+            background: #e7e0d6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #987052;
+            font-size: 70px;
+            font-weight: bold;
+            overflow: hidden;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 24px;
+            background: #987052;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #79563e;
+        }
+
+        .btn-outline {
+            background: white;
+            color: #222222;
+            border: 1px solid #e1d8ca;
+        }
+
+        .btn-outline:hover {
+            background: #e7e0d6;
+        }
+
+        section {
+            padding: 75px 8%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 35px;
+        }
+
+        .white {
+            background: white;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(210px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e1d8ca;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #64748b;
+        }
+
+        .skills .card {
+            text-align: center;
+        }
+
+        footer {
+            background: #222222;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 800px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding: 50px 6%;
+            }
+
+            .photo {
+                width: 200px;
+                height: 200px;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            nav {
+                gap: 12px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Portafolio</div>
+
+    <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#educacion">Educación</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Yerik Castro</h1>
+
+            <div class="subtitle">
+                Ingeniería Industrial | Análisis de Datos
+                e Inteligencia Artificial
+            </div>
+
+            <p class="description">
+                Estudiante de Ingeniería Industrial en la
+                Universidad San Francisco de Quito (USFQ),
+                apasionado por el análisis de datos,
+                la inteligencia artificial y la optimización
+                de procesos. Interesado en desarrollar
+                soluciones tecnológicas que contribuyan a
+                la eficiencia operativa y a la toma de
+                decisiones empresariales.
+            </p>
+
+            <div class="buttons">
+                <a class="btn" href="#experiencia">
+                    Ver experiencia
+                </a>
+
+                <a class="btn" href="#proyectos">
+                    Ver proyectos
+                </a>
+
+                <a class="btn btn-outline"
+                   href="https://github.com/yeriknahirca-gif">
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+        <div class="photo">YC</div>
+    </section>
+
+    <section id="sobre-mi" class="white">
+        <h2>Sobre mí</h2>
+
+        <div class="card">
+            <p>
+                Mi formación en Ingeniería Industrial
+                combina herramientas de análisis,
+                optimización y tecnología para resolver
+                problemas y mejorar procesos.
+                Me interesa especialmente la aplicación
+                de inteligencia artificial y análisis
+                de datos en entornos empresariales.
+            </p>
+        </div>
+    </section>
+
+    <section id="habilidades" class="skills">
+        <h2>Habilidades técnicas</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Análisis de datos y optimización</p>
+            </div>
+
+            <div class="card">
+                <h3>Power BI</h3>
+                <p>Dashboards e inteligencia de negocios</p>
+            </div>
+
+            <div class="card">
+                <h3>Excel</h3>
+                <p>Análisis y gestión de datos</p>
+            </div>
+
+            <div class="card">
+                <h3>SQL</h3>
+                <p>Consultas y bases de datos</p>
+            </div>
+
+            <div class="card">
+                <h3>DAX</h3>
+                <p>Medidas e indicadores</p>
+            </div>
+
+            <div class="card">
+                <h3>Power Query</h3>
+                <p>Limpieza y transformación de datos</p>
+            </div>
+
+            <div class="card">
+                <h3>Inteligencia Artificial</h3>
+                <p>Machine Learning y automatización</p>
+            </div>
+
+            <div class="card">
+                <h3>GitHub</h3>
+                <p>Gestión de proyectos y repositorios</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="experiencia" class="white">
+        <h2>Experiencia</h2>
+        <div class="card">
+            <p>Sección en preparación.</p>
+        </div>
+    </section>
+
+    <section id="proyectos">
+        <h2>Proyectos</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Proyectos académicos</h3>
+
+                <p>
+                    Proyectos de análisis de datos,
+                    visualización e inteligencia de negocios.
+                </p>
+
+                <br>
+
+                <a class="btn"
+                   href="https://github.com/yeriknahirca-gif/Portafolio_IIN2002_YCastro_Fall_202610/tree/main/Proyectos">
+                    Ver proyectos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="educacion" class="white">
+        <h2>Educación y certificaciones</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>Ingeniería Industrial</h3>
+                <p>Universidad San Francisco de Quito</p>
+                <p>Formación universitaria en curso</p>
+            </div>
+
+            <div class="card">
+                <h3>Cursos y certificaciones</h3>
+                <p>Certificados de formación complementaria.</p>
+
+                <br>
+
+                <a class="btn"
+                   href="https://github.com/yeriknahirca-gif/Portafolio_IIN2002_YCastro_Fall_202610/tree/main/Certificados">
+                    Ver certificados
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <div class="card">
+            <h3>Yerik Castro</h3>
+            <p>Quito, Ecuador</p>
+
+            <br>
+
+            <a class="btn"
+               href="https://github.com/yeriknahirca-gif">
+                Perfil de GitHub
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Yerik Castro | Portafolio profesional</p>
+</footer>
+
+</body>
+</html>
