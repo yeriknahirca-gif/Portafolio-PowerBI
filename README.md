@@ -1,4 +1,7 @@
 # Portafolio de Power BI
+## 🌐 Portafolio web
+
+[**Acceder al portafolio web completo**](https://yeriknahirca-gif.github.io/Portafolio_IIN2002_YCastro_Fall_202610/)
 
 ## Sobre mí
 
